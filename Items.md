@@ -1,0 +1,17 @@
+## Baubles
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/trinket_balloon.png)[Balloon](https://github.com/CursedFlames/BountifulBaubles/wiki/Balloon)  
+[Cobalt Shield](https://github.com/CursedFlames/BountifulBaubles/wiki/Cobalt-Shield)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/trinket_obsidian_skull.png)[Obsidian Skull](https://github.com/CursedFlames/BountifulBaubles/wiki/Obsidian-Skull)  
+[Obsidian Shield](https://github.com/CursedFlames/BountifulBaubles/wiki/Obsidian-Shield)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/trinket_ankh_charm.png)[Ankh Charm & components](https://github.com/CursedFlames/BountifulBaubles/wiki/Ankh-Charm)  
+[Ankh Shield](https://github.com/CursedFlames/BountifulBaubles/wiki/Ankh-Shield)  
+[Flywheel Rings](https://github.com/CursedFlames/BountifulBaubles/wiki/Flywheel-Ring)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/trinket_lucky_horseshoe.png)[Lucky Horseshoe](https://github.com/CursedFlames/BountifulBaubles/wiki/Lucky-Horseshoe)  
+[Sin Pendants](https://github.com/CursedFlames/BountifulBaubles/wiki/Sin-Pendant)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/trinket_broken_heart.png)[Broken Heart](https://github.com/CursedFlames/BountifulBaubles/wiki/Broken-Heart)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/amulet_cross.png)[Cross Necklace](https://github.com/CursedFlames/BountifulBaubles/wiki/Cross-Necklace)  
+## Other Items  
+[Flare Gun](https://github.com/CursedFlames/BountifulBaubles/wiki/Flare-Gun)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/phantom_prism.png)[Phantom Prism](https://github.com/CursedFlames/BountifulBaubles/wiki/Phantom-Prism)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/potion_recall.png)![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/magic_mirror.png)[Recall Potion/Magic Mirror](https://github.com/CursedFlames/BountifulBaubles/wiki/Magic-Mirror)  
+![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/potion_wormhole.png)![](https://github.com/CursedFlames/BountifulBaubles/raw/master/src/main/resources/assets/bountifulbaubles/textures/items/wormhole_mirror.png)[Wormhole Potion/Wormhole Mirror](https://github.com/CursedFlames/BountifulBaubles/wiki/Wormhole-Mirror)  
