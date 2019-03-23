@@ -35,7 +35,7 @@ Sometimes drops from shulkers.
 ### Ring of Free Action
 Can be equipped in a ring slot. Grants immunity to slowness and levitation, and allows free movement through cobwebs.  
 #### Recipe:
-![](https://github.com/CursedFlames/BountifulBaubles/wiki/images/recipes/ring_free_action_recipe.png)
+![](https://github.com/CursedFlames/BountifulBaubles/wiki/images/recipes/ring_free_action_recipe.png)  
 (note: does not give +7% speed, even though the ring of overclocking is a component. In general, if an effect isn't listed for an item, it doesn't have that effect, even if its components do)
 ### Black Dragon Scale
 Can be equipped in any bauble slot. Grants immunity to wither.
