@@ -19,7 +19,7 @@ With Botania:
 ## Ankh Charm Components
 ### Sunglasses
 Can be equipped in head bauble slot or helmet slot. Grants immunity to blindness.  
-Generates in dungeon chests, and can be crafted with [spectral silt](https://github.com/CursedFlames/BountifulBaubles/wiki/Spectral-Silt)
+Generates in dungeon chests, and can be crafted with [spectral silt](https://github.com/CursedFlames/BountifulBaubles/wiki/Spectral-Silt).
 ### Forbidden Fruit
 Can be equipped in any bauble slot. Grants immunity to hunger (status effect) and nausea.  
 Rarely drops from husks.
